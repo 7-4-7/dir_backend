@@ -1,8 +1,8 @@
 from fastapi import FastAPI
-
 from utils import get_text_embedding, get_topk_records
 
 app = FastAPI()
+
 
 @app.get('/')
 def health_check():
