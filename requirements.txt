@@ -1,8 +1,8 @@
-torch
+torch==2.6.0
 transformers
 fastapi
 uvicorn
 pillow
-pinecone[grpc]
+pinecone-client[grpc]
 pinecone
-dotenv
+python-dotenv
